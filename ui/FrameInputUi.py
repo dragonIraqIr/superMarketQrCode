@@ -149,4 +149,8 @@ class Ui_Form(object):
         self.pushButton_11.setText(QCoreApplication.translate("Form", u"9", None))
         self.pushButton_9.setText(QCoreApplication.translate("Form", u"X", None))
     # retranslateUi
+    ########################
+    ########################
+    ########################
+    ########################
 
