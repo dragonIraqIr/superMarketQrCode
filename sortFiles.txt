@@ -1,0 +1,18 @@
+store_pos/
+├── main.py                 # نقطة التشغيل
+├── requirements.txt        # المكتبات
+├── config.py               # الإعدادات
+├── db/
+│   ├── __init__.py
+│   ├── database.py         # الاتصال والإعدادات الآمنة
+│   └── schema.sql          # الجداول
+├── services/
+│   ├── __init__.py
+│   ├── barcode_service.py  # توليد الباركود
+│   └── backup_service.py   # النسخ الاحتياطي
+├── ui/
+│   ├── __init__.py
+│   └── main_window.py      # واجهة إدخال المنتجات
+├── backups/                # تُنشأ تلقائياً
+└── tests/
+    └── test_backup.py
